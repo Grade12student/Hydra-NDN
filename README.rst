@@ -1,7 +1,7 @@
 ndn-hydra: an NDN distributed repo
 ==================================
 
-Hydra (ndn-hydra) is a multi-university research project involving the University of California, Los Angeles (UCLA) and Texas Tech University (TTU).
+Hydra (ndn-hydra) is a multi-university research project involving the University of California, Los Angeles (UCLA) and Tennessee Tech University (TTU).
 
 A Named Data Networking (NDN) Distributed Repo implementation using python-ndn_ nicknamed ``ndn-hydra``.
 
