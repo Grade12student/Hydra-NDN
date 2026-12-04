@@ -1,7 +1,7 @@
 Authors
 =======
 
-Hydra (ndn-hydra) is a multi-university research project involving the University of California, Los Angeles (UCLA) and Texas Tech University (TTU).
+Hydra (ndn-hydra) is a multi-university research project involving the University of California, Los Angeles (UCLA) and Tennessee Tech University (TTU).
 
 * Justin Presley       <https://github.com/justincpresley>
 * Xi Wang              <https://github.com/Grade12student>
